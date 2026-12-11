@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580">
+  <rect width="1000" height="580" fill="#FFFCF5"/>
+  <text x="40" y="52" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="700" fill="#6B5B47">全链路工作流 · 六步</text>
+  <text x="40" y="80" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15" fill="#8A7A66">从链接到可追溯、经过核验的结构化笔记</text>
+  <line x1="40" y1="96" x2="960" y2="96" stroke="#D9CDBB" stroke-width="2"/>
+
+  <!-- Row 1 -->
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    <!-- card 1 -->
+    <rect x="30" y="120" width="290" height="160" rx="14" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="2"/>
+    <circle cx="62" cy="154" r="17" fill="#B45A3C"/>
+    <text x="62" y="161" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="88" y="160" font-size="19" font-weight="700" fill="#6B5B47">提取文本素材</text>
+    <text x="50" y="196" font-size="14" fill="#8A7A66">zw_summary 抓取 · 字幕优先</text>
+    <text x="50" y="220" font-size="14" fill="#8A7A66">无字幕自动 ASR 兜底转写</text>
+    <text x="50" y="244" font-size="14" fill="#8A7A66">BV 号 / 短链 / 本地稿均可</text>
+    <text x="50" y="268" font-size="13" fill="#8B9D77">产物：占位稿 + 缓存文字稿</text>
+
+    <!-- card 2 -->
+    <rect x="355" y="120" width="290" height="160" rx="14" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="2"/>
+    <circle cx="387" cy="154" r="17" fill="#B45A3C"/>
+    <text x="387" y="161" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="413" y="160" font-size="19" font-weight="700" fill="#6B5B47">完整性检查</text>
+    <text x="375" y="196" font-size="14" fill="#8A7A66">试看片段识别，禁包装成全片</text>
+    <text x="375" y="220" font-size="14" fill="#8A7A66">时长异常 / 充电专属预警</text>
+    <text x="375" y="244" font-size="14" fill="#8A7A66">多 P 合集默认只处理第 1 个</text>
+    <text x="375" y="268" font-size="13" fill="#8B9D77">工具：probe_part.py</text>
+
+    <!-- card 3 -->
+    <rect x="680" y="120" width="290" height="160" rx="14" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="2"/>
+    <circle cx="712" cy="154" r="17" fill="#B45A3C"/>
+    <text x="712" y="161" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="738" y="160" font-size="19" font-weight="700" fill="#6B5B47">切片读取</text>
+    <text x="700" y="196" font-size="14" fill="#8A7A66">长稿按字符切片，防单行截断</text>
+    <text x="700" y="220" font-size="14" fill="#8A7A66">并行批量读完（每轮 6–8 片）</text>
+    <text x="700" y="244" font-size="14" fill="#8A7A66">保留缓存原文供复核</text>
+    <text x="700" y="268" font-size="13" fill="#8B9D77">命令：--slice --chunk-size</text>
+
+    <!-- arrows row1 -->
+    <path d="M322 200 L350 200" stroke="#B45A3C" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+    <path d="M647 200 L675 200" stroke="#B45A3C" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+    <!-- wrap arrow -->
+    <path d="M825 282 L825 300 Q825 312 813 312 L175 312 Q163 312 163 324 L163 336" stroke="#B45A3C" stroke-width="2.5" fill="none" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+
+    <!-- Row 2 -->
+    <!-- card 4 highlighted -->
+    <rect x="30" y="340" width="290" height="160" rx="14" fill="#FDF4EC" stroke="#B45A3C" stroke-width="3"/>
+    <circle cx="62" cy="374" r="17" fill="#B45A3C"/>
+    <text x="62" y="381" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="88" y="380" font-size="19" font-weight="700" fill="#B45A3C">专名核验 ★灵魂</text>
+    <text x="50" y="416" font-size="14" fill="#8A7A66">同音错字逐条联网校正</text>
+    <text x="50" y="440" font-size="14" fill="#8A7A66">断言/数字核实，倍率对口径</text>
+    <text x="50" y="464" font-size="14" fill="#8A7A66">严禁改缓存原始转写文件</text>
+    <text x="50" y="488" font-size="13" fill="#B45A3C">Cloud→Claude · 鬼屋子→鬼谷子</text>
+
+    <!-- card 5 -->
+    <rect x="355" y="340" width="290" height="160" rx="14" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="2"/>
+    <circle cx="387" cy="374" r="17" fill="#B45A3C"/>
+    <text x="387" y="381" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="413" y="380" font-size="19" font-weight="700" fill="#6B5B47">七块定式笔记</text>
+    <text x="375" y="416" font-size="14" fill="#8A7A66">元数据 · 简介原文 · 一句话总览</text>
+    <text x="375" y="440" font-size="14" fill="#8A7A66">分段详解 · 核心观点 · 金句</text>
+    <text x="375" y="464" font-size="14" fill="#8A7A66">✅/⚠️ 事实对照表</text>
+    <text x="375" y="488" font-size="13" fill="#8B9D77">转写稿不进正文</text>
+
+    <!-- card 6 -->
+    <rect x="680" y="340" width="290" height="160" rx="14" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="2" stroke-dasharray="6 4"/>
+    <circle cx="712" cy="374" r="17" fill="#8B9D77"/>
+    <text x="712" y="381" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+    <text x="738" y="380" font-size="19" font-weight="700" fill="#6B5B47">关键帧（可选）</text>
+    <text x="700" y="416" font-size="14" fill="#8A7A66">场景检测优先，静态图降级抽帧</text>
+    <text x="700" y="440" font-size="14" fill="#8A7A66">原编号帧 + 联系表 + 元数据</text>
+    <text x="700" y="464" font-size="14" fill="#8A7A66">先看画面再语义命名</text>
+    <text x="700" y="488" font-size="13" fill="#8B9D77">工具：keyframes.py</text>
+
+    <path d="M322 420 L350 420" stroke="#B45A3C" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+    <path d="M647 420 L675 420" stroke="#B45A3C" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+
+    <text x="40" y="548" font-size="14" fill="#8A7A66">写入前必备份到 .backup-YYYY-MM-DD/ · 仅在含 STUB 标记时覆盖占位稿 · 交付前读回检查</text>
+  </g>
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#B45A3C"/>
+    </marker>
+  </defs>
+</svg>

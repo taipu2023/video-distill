@@ -1,0 +1,7 @@
+# video-distill 运行依赖（跨平台，Python 3.10+）
+# 抓字幕/元数据 + 无字幕视频的语音识别兜底
+yt-dlp>=2025.1.1
+# 轻量 ASR：基于 CTranslate2，无需 PyTorch，模型按需下载
+faster-whisper>=1.0.3
+# 自带 ffmpeg 静态二进制，系统未装 ffmpeg 时兜底（抽音频 / 关键帧）
+imageio-ffmpeg>=0.5.1

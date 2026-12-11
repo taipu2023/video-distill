@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560">
+  <rect width="1000" height="560" fill="#FFFCF5"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="40" y="50" font-size="30" font-weight="700" fill="#6B5B47">固化的 12 条使用习惯</text>
+    <text x="40" y="78" font-size="15" fill="#8A7A66">从实战沉淀的硬规则，写进 SKILL.md 与 habits.md</text>
+    <line x1="40" y1="94" x2="960" y2="94" stroke="#D9CDBB" stroke-width="2"/>
+
+    <!-- 3 columns x 4 rows of compact items -->
+    <g font-size="13.5" fill="#6B5B47">
+      <!-- col1 -->
+      <rect x="40" y="116" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="58" y="142" font-size="15" font-weight="700" fill="#B45A3C">① 备份铁律</text>
+      <text x="58" y="166">写入前 cp 到 .backup-YYYY-MM-DD/</text>
+      <text x="58" y="190">绝不删旧文件，新版本加版本号</text>
+
+      <rect x="40" y="218" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="58" y="244" font-size="15" font-weight="700" fill="#B45A3C">③ 转写稿不进正文</text>
+      <text x="58" y="268">只存缓存，正文只放提炼后的笔记</text>
+      <text x="58" y="292">缓存原文保留供复核</text>
+
+      <rect x="40" y="320" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="58" y="346" font-size="15" font-weight="700" fill="#B45A3C">⑤ 七块定式</text>
+      <text x="58" y="370">元数据→简介→总览→详解→观点</text>
+      <text x="58" y="394">→金句→事实对照，结构固定</text>
+
+      <rect x="40" y="422" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="58" y="448" font-size="15" font-weight="700" fill="#B45A3C">⑦ 自动探测</text>
+      <text x="58" y="472">代理与 Whisper 解释器自动探测</text>
+      <text x="58" y="496">不依赖固定路径，换机也能跑</text>
+
+      <!-- col2 -->
+      <rect x="352" y="116" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="370" y="142" font-size="15" font-weight="700" fill="#B45A3C">② 只在 STUB 时覆盖</text>
+      <text x="370" y="166">仅含 ZW_SUMMARY_STUB 标记才覆盖</text>
+      <text x="370" y="190">已是正式总结未经授权不动</text>
+
+      <rect x="352" y="218" width="296" height="90" rx="10" fill="#FDF4EC" stroke="#B45A3C" stroke-width="2"/>
+      <text x="370" y="244" font-size="15" font-weight="700" fill="#B45A3C">④ 专名必核验 ★</text>
+      <text x="370" y="268">同音错字逐条联网校正，不盲替</text>
+      <text x="370" y="292">教训：祖父衍→主父偃、batch→bash</text>
+
+      <rect x="352" y="320" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="370" y="346" font-size="15" font-weight="700" fill="#B45A3C">⑥ ✅/⚠️ 事实对照</text>
+      <text x="370" y="370">每条核实结论标注可信状态</text>
+      <text x="370" y="394">不把存疑说成事实</text>
+
+      <rect x="352" y="422" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="370" y="448" font-size="15" font-weight="700" fill="#B45A3C">⑧ 长稿切片并行读</text>
+      <text x="370" y="472">超 2000 字符切片，防单行截断</text>
+      <text x="370" y="496">每轮 6–8 片读完全文再下笔</text>
+
+      <!-- col3 -->
+      <rect x="664" y="116" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="682" y="142" font-size="15" font-weight="700" fill="#B45A3C">⑨ 交付前读回检查</text>
+      <text x="682" y="166">不得把占位稿报为完成</text>
+      <text x="682" y="190">交付路径 + 要点概览</text>
+
+      <rect x="664" y="218" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="682" y="244" font-size="15" font-weight="700" fill="#B45A3C">⑩ 关键帧降级策略</text>
+      <text x="682" y="268">场景检测优先，静态图按分钟抽</text>
+      <text x="682" y="292">原编号帧一律保留</text>
+
+      <rect x="664" y="320" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="682" y="346" font-size="15" font-weight="700" fill="#B45A3C">⑪ 语义命名看画面</text>
+      <text x="682" y="370">先看联系表再命名，不凭直觉</text>
+      <text x="682" y="394">教训：曾整体偏移一帧</text>
+
+      <rect x="664" y="422" width="296" height="90" rx="10" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="1.5"/>
+      <text x="682" y="448" font-size="15" font-weight="700" fill="#B45A3C">⑫ 先 spec 后生成</text>
+      <text x="682" y="472">大操作先规划确认，再一次到位</text>
+      <text x="682" y="496">不凭直觉改已沉淀文件</text>
+    </g>
+  </g>
+</svg>

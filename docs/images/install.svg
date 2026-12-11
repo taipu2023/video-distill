@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360">
+  <rect width="1000" height="360" fill="#FFFCF5"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',sans-serif">
+    <text x="40" y="50" font-size="30" font-weight="700" fill="#6B5B47">新机器安装 · 三步</text>
+    <text x="40" y="78" font-size="15" fill="#8A7A66">首次联网，之后抓有字幕视频与本地稿均离线可用</text>
+    <line x1="40" y1="94" x2="960" y2="94" stroke="#D9CDBB" stroke-width="2"/>
+
+    <rect x="40" y="130" width="280" height="150" rx="14" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="2"/>
+    <circle cx="72" cy="164" r="17" fill="#B45A3C"/>
+    <text x="72" y="171" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="98" y="170" font-size="18" font-weight="700" fill="#6B5B47">准备 Python 3.10+</text>
+    <text x="60" y="206" font-size="13" fill="#8A7A66">macOS：brew install python@3.11</text>
+    <text x="60" y="230" font-size="13" fill="#8A7A66">Ubuntu：apt install python3-venv</text>
+    <text x="60" y="254" font-size="13" fill="#8A7A66">Windows：python.org 安装勾 PATH</text>
+
+    <rect x="360" y="130" width="280" height="150" rx="14" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="2"/>
+    <circle cx="392" cy="164" r="17" fill="#B45A3C"/>
+    <text x="392" y="171" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="418" y="170" font-size="18" font-weight="700" fill="#6B5B47">拷贝整包并运行安装</text>
+    <text x="380" y="206" font-size="13" fill="#8A7A66">macOS / Linux：bash install.sh</text>
+    <text x="380" y="230" font-size="13" fill="#8A7A66">Windows：双击 install.bat</text>
+    <text x="380" y="254" font-size="13" fill="#8B9D77">可指定自定义 skills 目录</text>
+
+    <rect x="680" y="130" width="280" height="150" rx="14" fill="#FFFFFF" stroke="#E8DFCF" stroke-width="2"/>
+    <circle cx="712" cy="164" r="17" fill="#8B9D77"/>
+    <text x="712" y="171" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="738" y="170" font-size="18" font-weight="700" fill="#6B5B47">自检后直接使用</text>
+    <text x="700" y="206" font-size="13" fill="#8A7A66">bootstrap.py --check</text>
+    <text x="700" y="230" font-size="13" fill="#8A7A66">看 yt-dlp / ASR / ffmpeg 全绿</text>
+    <text x="700" y="254" font-size="13" fill="#8B9D77">把包放进 skills 目录即可用</text>
+
+    <path d="M322 205 L354 205" stroke="#B45A3C" stroke-width="2.5" fill="none" marker-end="url(#ah3)"/>
+    <path d="M642 205 L674 205" stroke="#B45A3C" stroke-width="2.5" fill="none" marker-end="url(#ah3)"/>
+
+    <rect x="40" y="300" width="920" height="42" rx="10" fill="#FDF4EC" stroke="#E8DFCF" stroke-width="1.5"/>
+    <text x="60" y="327" font-size="14" fill="#6B5B47">安装器自动做：建专属 venv → 装 yt-dlp + faster-whisper + imageio-ffmpeg → 写本机配置 → 自检；目标已存在先备份</text>
+  </g>
+  <defs>
+    <marker id="ah3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#B45A3C"/>
+    </marker>
+  </defs>
+</svg>

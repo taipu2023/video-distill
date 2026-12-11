@@ -1,0 +1,20 @@
+{
+  "whisper": {
+    "backend": "auto",
+    "model": "base",
+    "python": "",
+    "parallel_workers": 0
+  },
+  "proxy": "",
+  "output": {
+    "dir": ""
+  },
+  "_comment": {
+    "whisper.backend": "auto / faster-whisper / openai-whisper",
+    "whisper.model": "base（均衡）/ small（中文专名更准，约翻倍耗时）",
+    "whisper.python": "ASR 解释器绝对路径；bootstrap 自动生成并指向 ~/.video-distill/venv，留空则自动探测",
+    "whisper.parallel_workers": "长音频并行分片数，0=自动按 CPU/内存计算",
+    "proxy": "留空自动读系统/环境变量代理；仅 YouTube/X 用，如 http://127.0.0.1:7897",
+    "output.dir": "笔记输出目录，留空=当前工作目录；支持 ~"
+  }
+}
